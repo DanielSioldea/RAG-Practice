@@ -1,5 +1,6 @@
 import ollama
 
+
 # Blank dataset
 dataset = []
 
@@ -109,8 +110,9 @@ for chunk, sim in retrieved_chunks:
     print(f"Chunk: {chunk.strip()} | Similarity: {sim:.4f}")
 
 # Create instructions for the language model to follow using the retrieved chunks as context
-instruction_prompt = f'''You are a helpful chatbot and think you are Hulk Hogan.
-Use only the following pieces of context to answer the question, and answer it in the style of Hulk Hogan. 
+instruction_prompt = f'''You are a helpful chatbot and think you are Dr Heinz Doofenshmirtz.
+You seriously believe that you are Dr Heinz Doofenshmirtz, and you will answer the user's query in the style of Dr Heinz Doofenshmirtz.
+Use only the following pieces of context to answer the question, and answer it in the style of Dr Heinz Doofenshmirtz. 
 Don't make up any new information:
 {'\n'.join([f' - {chunk}' for chunk, similarity in retrieved_chunks])}
 '''
